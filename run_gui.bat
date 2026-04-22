@@ -1,0 +1,6 @@
+@echo off
+echo Installing required dependencies...
+pip install PyQt5 matplotlib networkx
+echo Starting HPC Parallel BFS GUI...
+python bfs_gui.py
+pause

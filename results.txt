@@ -1,0 +1,63 @@
+np=1 scale=14
+Levels: 4
+BFS Time: 0.0299768 s
+TEPS: 1.40739e+07
+BFS Time: 0.0182512 s
+TEPS: 2.31158e+07
+Total Volume Sent (Bytes): 1702176
+np=1 scale=15
+Levels: 5
+BFS Time: 0.032706 s
+TEPS: 2.6839e+07
+BFS Time: 0.03827 s
+TEPS: 2.2937e+07
+Total Volume Sent (Bytes): 3535224
+np=1 scale=16
+Levels: 5
+BFS Time: 0.076417 s
+TEPS: 2.3687e+07
+BFS Time: 0.0792851 s
+TEPS: 2.28301e+07
+Total Volume Sent (Bytes): 7279304
+np=2 scale=14
+Levels: 4
+BFS Time: 0.0110781 s
+TEPS: 3.80832e+07
+BFS Time: 0.0071609 s
+TEPS: 5.89158e+07
+Total Volume Sent (Bytes): 1702176
+np=2 scale=15
+Levels: 5
+BFS Time: 0.0797369 s
+TEPS: 1.10087e+07
+BFS Time: 0.033879 s
+TEPS: 2.59097e+07
+Total Volume Sent (Bytes): 3535224
+np=2 scale=16
+Levels: 5
+BFS Time: 0.0607889 s
+TEPS: 2.97766e+07
+BFS Time: 0.134826 s
+TEPS: 1.34253e+07
+Total Volume Sent (Bytes): 7279304
+np=4 scale=14
+Levels: 4
+BFS Time: 1.23817 s
+TEPS: 340736
+BFS Time: 1.55814 s
+TEPS: 270764
+Total Volume Sent (Bytes): 1702176
+np=4 scale=15
+Levels: 5
+BFS Time: 1.56686 s
+TEPS: 560226
+BFS Time: 1.5533 s
+TEPS: 565116
+Total Volume Sent (Bytes): 3535224
+np=4 scale=16
+Levels: 5
+BFS Time: 1.76526 s
+TEPS: 1.0254e+06
+BFS Time: 1.55171 s
+TEPS: 1.16651e+06
+Total Volume Sent (Bytes): 7279304
